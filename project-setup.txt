@@ -1,0 +1,51 @@
+npm run dev    #run only under on your project
+
+
+localhost:3000      #for Frontend
+localhost:5000       #for backend
+
+
+
+🔗 GitHub Repo:
+https://github.com/bradtraversy/mern-auth
+
+🧩 Features
+    User Register / Login (JWT)
+    Protected Routes
+    Simple CRUD (Profile / Data)
+    React Hooks
+    Express + MongoDB
+
+MERN flow (Frontend → Backend → DB)
+
+    JWT authentication
+    React + API integration
+    Folder structure (basic but clean)
+    ⏱ Time
+    👉 2–3 days me complete
+    Perfect warm-up 🔥
+
+
+
+**************Check Mungodb status**************
+sudo systemctl status mongod
+
+
+
+
+
+MongoDB Atlas       : it's a could of Mungo DB
+
+
+
+https://www.mongodb.com/cloud/atlas
+
+1. Sign in
+2. Create cluster #hosting
+3. DB User
+4. Allow ip access
+
+
+
+check be npm run server
+

@@ -1,0 +1,10 @@
+
+
+
+chmod +x system-package-status.sh          it's add only exexutable file
+
+chmod 777 system-package-status.sh
+
+
+
+
